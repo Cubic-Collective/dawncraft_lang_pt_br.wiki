@@ -4,4 +4,4 @@
 
 # Progresso
 
-- [ ] condfig
+- [ ] config
