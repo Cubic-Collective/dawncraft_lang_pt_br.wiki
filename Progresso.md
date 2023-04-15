@@ -1,3 +1,0 @@
-# Progresso
-
-...
