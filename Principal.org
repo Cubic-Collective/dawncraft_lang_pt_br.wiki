@@ -4,4 +4,8 @@
 
 * Progresso
 
-- [ ] config
+* TODO Organize party [2/4]
+  - [-] call people [1/2]
+    - [ ] Peter
+    - [X] Sarah
+  - [X] order food
