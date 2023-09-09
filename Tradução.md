@@ -1,10 +1,10 @@
 # Status da Tradução
 ### Legenda
 * 🟩 Traduzido
-* 🟧 Tradução Original
 * 🟦 Em Revisão
 * 🟨 Incompleto
 * 🟥 Não Traduzido
+* 🟧 Tradução Original
 
 ### FTBQuests
 * 🟥 A Little... Help (a_little_help.snbt)]
