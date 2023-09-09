@@ -29,3 +29,7 @@
 * 🟩 Apotheosis (apotheosis)
 * 🟩 Aquamirae (aquamirae)
 * 🟩 Ars Nouveau (ars_nouveau)
+* 🟥 Atlas Lib (atlaslib)
+* 🟩 AutoRegLib (autoreglib)
+* 🟩 BrassAmber BattleTowers (ba_bt)
+* 🟩 Bad Mobs (badmobs)
