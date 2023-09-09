@@ -1,6 +1,7 @@
 # Status da Tradução
 ### Legenda
 * 🟩 Traduzido
+* 🟧 Tradução Original
 * 🟦 Em Revisão
 * 🟨 Incompleto
 * 🟥 Não Traduzido
