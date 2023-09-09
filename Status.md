@@ -1,9 +1,9 @@
 # Status da Tradução
-## Legenda
+### Legenda
 * 🟩 Traduzido
 * 🟨 Incompleto
 * 🟥 Não Traduzido
 
-## FTBQuests
-## Missões
-## Mods
+### FTBQuests
+### Missões
+### Mods
