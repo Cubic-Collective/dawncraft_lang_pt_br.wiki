@@ -34,3 +34,4 @@
 * 🟩 BrassAmber BattleTowers (ba_bt)
 * 🟩 Bad Mobs (badmobs)
 * 🟩 Better Compatibility Checker (bcc)
+* 🟩 Better Biome Blend (betterbiomeblend)
