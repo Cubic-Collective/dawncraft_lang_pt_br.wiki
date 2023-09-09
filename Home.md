@@ -25,3 +25,7 @@
 ### Mods
 * 🟩 Alex's Delight (alexsdelight)
 * 🟧 Alex's Mobs (alexsmobs)
+* 🟩 Antique Atlas (antiqueatlas)
+* 🟩 Apotheosis (apotheosis)
+* 🟩 Aquamirae (aquamirae)
+* 🟩 Ars Nouveau (ars_nouveau)
