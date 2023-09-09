@@ -24,3 +24,4 @@
 * 🟩 118/118 - 100%
 ### Mods
 * 🟩 Alex's Delight
+* 🟧 Alex's Mobs
