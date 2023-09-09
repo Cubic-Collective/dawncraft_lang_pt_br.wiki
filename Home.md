@@ -33,3 +33,4 @@
 * 🟩 AutoRegLib (autoreglib)
 * 🟩 BrassAmber BattleTowers (ba_bt)
 * 🟩 Bad Mobs (badmobs)
+* 🟩 Better Compatibility Checker (bcc)
