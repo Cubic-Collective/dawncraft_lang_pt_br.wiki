@@ -20,5 +20,5 @@
 * 🟩 Useful Info (useful_commands_for_servers.snbt)
 * 🟥 Witchcraft (witchcraft.snbt)
 ### Missões
-* 🟩 118/118 (100%)
+* 🟩 118/118 - 100%
 ### Mods
