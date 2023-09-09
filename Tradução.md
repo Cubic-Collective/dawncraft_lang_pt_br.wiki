@@ -6,7 +6,18 @@
 * 🟥 Não Traduzido
 
 ### FTBQuests
-* 🟥 A Little... Help (a_little_help.snbt)
+* 🟥 A Little... Help (a_little_help.snbt)]
+* 🟩 Notorious Creatures in this Realm... (bossesminibosses_in_this_realm.snbt)
+* 🟩 Brewing (brewing.snbt)
+* 🟥 Getting Started (dawncraft.snbt)
+* 🟩 Enchanting (enchanting.snbt)
+* 🟥 Exploration (exploration.snbt)
+* 🟩 Lost and Found (Quest Map Replacements) (lost__found_quest_map_replacements.snbt)
+* 🟩 Magic (magic.snbt)
+* 🟩 Reforging and Socketing (reforging_and_socketing.snbt)
+* 🟩 Storage (storage.snbt)
+* 🟩 Test (test.snbt)
+* 🟩 Useful Info (useful_commands_for_servers.snbt)
 * 🟥 Witchcraf (witchcraft.snbt)
 ### Missões
 ### Mods
