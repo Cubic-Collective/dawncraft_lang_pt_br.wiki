@@ -23,3 +23,4 @@
 ### Missões
 * 🟩 118/118 - 100%
 ### Mods
+* 🟩 Alex's Delight
