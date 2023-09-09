@@ -1,4 +1,4 @@
-# Estado da Tradução
+# Progresso da Tradução
 ### Legenda
 * 🟩 Traduzido
 * 🟦 Em Revisão
