@@ -1,6 +1,9 @@
 # Status da Tradução
 ## Legenda
-* :white_check_mark: Traduzido
+* 🟩 Traduzido
+* 🟨 Incompleto
+* 🟥 Não Traduzido
+
 ## FTBQuests
 ## Missões
 ## Mods
