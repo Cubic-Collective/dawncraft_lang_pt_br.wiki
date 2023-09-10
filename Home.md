@@ -7,7 +7,7 @@
 * 🟧 Tradução Original
 
 ### FTBQuests
-* 🟥 A Little... Help (a_little_help.snbt)
+* 🟩 A Little... Help (a_little_help.snbt)
 * 🟩 Notorious Creatures in this Realm... (bossesminibosses_in_this_realm.snbt)
 * 🟩 Brewing (brewing.snbt)
 * 🟥 Getting Started (dawncraft.snbt)
