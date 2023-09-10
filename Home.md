@@ -23,7 +23,7 @@
 ### Missões
 * 🟩 118/118 - 100%
 ### Mods
-* 🟩 [Alex's Delight](https://www.curseforge.com/minecraft/mc-mods/alexs-delight) [(alexsdelight)](https://github.com/GMalvestiti/dawncraft_lang_pt_br/tree/main/global_packs/required_resources/Tradu%C3%A7%C3%A3o%20DawnCraft%20PT_BR/assets/alexsdelight/lang)
+* 🟩 [Alex's Delight](https://www.curseforge.com/minecraft/mc-mods/alexs-delight) (alexsdelight)
 * 🟧 Alex's Mobs (alexsmobs)
 * 🟩 Antique Atlas (antiqueatlas)
 * 🟩 Apotheosis (apotheosis)
