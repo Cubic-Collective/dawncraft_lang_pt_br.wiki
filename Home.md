@@ -1,1 +1,1 @@
-Welcome to the dawncraft_lang_pt_br wiki!
+Bem-vindo à tradução pt-br de Dawncraft.
