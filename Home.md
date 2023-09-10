@@ -38,3 +38,6 @@
 * 🟩 YUNG's Better Desert Temples (betterdeserttemples)
 * 🟥 YUNG's Better Dungeons (betterdungeons)
 * 🟩 YUNG's Better Nether Fortresses (betterfortresses)
+* 🟩 YUNG's Better Ocean Monuments (betteroceanmonuments)
+* 🟩 Better Statistics Screen (betterstats)
+* 🟥 YUNG's Better Strongholds (betterstrongholds)
