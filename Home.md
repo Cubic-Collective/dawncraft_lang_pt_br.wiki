@@ -38,4 +38,3 @@
 * 🟩 YUNG's Better Desert Temples (betterdeserttemples)
 * 🟥 YUNG's Better Dungeons (betterdungeons)
 * 🟩 YUNG's Better Nether Fortresses (betterfortresses)
-* 
