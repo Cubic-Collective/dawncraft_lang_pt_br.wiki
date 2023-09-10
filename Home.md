@@ -54,6 +54,6 @@
 * 🟩 [Bygone Nether](https://www.curseforge.com/minecraft/mc-mods/bygone-nether) (bygonenether)
 * 🟩 [Callable Horses](https://www.curseforge.com/minecraft/mc-mods/callable-horses) (callablehorses)
 * 🟧 [L_Ender 's Cataclysm](https://www.curseforge.com/minecraft/mc-mods/l_ender-s-cataclysm) (cataclysm)
-* 🟧 [Claim Chunk] (https://www.curseforge.com/minecraft/mc-mods/claim-chunk) (cc)
+* 🟧 [Claim Chunk](https://www.curseforge.com/minecraft/mc-mods/claim-chunk) (cc)
 * 🟩 [Champions](https://www.curseforge.com/minecraft/mc-mods/champions) (champions)
 * 🟩 [Citadel](https://www.curseforge.com/minecraft/mc-mods/citadel) (citadel)
