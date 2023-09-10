@@ -41,3 +41,8 @@
 * 🟩 YUNG's Better Ocean Monuments (betteroceanmonuments)
 * 🟩 Better Statistics Screen (betterstats)
 * 🟥 YUNG's Better Strongholds (betterstrongholds)
+* 🟩 YUNG's Better Witch Huts (betterwitchhuts)
+* 🟩 BisectHosting Server Integration Menu (bhmenu)
+* 🟧 Biome Makeover (biomemakeover)
+* 🟩 Blood And Madness (bloodandmadness)
+* 🟨 Blue Skies (blue_skies)
