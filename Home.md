@@ -35,3 +35,7 @@
 * 🟩 Bad Mobs (badmobs)
 * 🟩 Better Compatibility Checker (bcc)
 * 🟩 Better Biome Blend (betterbiomeblend)
+* 🟩 YUNG's Better Desert Temples (betterdeserttemples)
+* 🟥 YUNG's Better Dungeons (betterdungeons)
+* 🟩 YUNG's Better Nether Fortresses (betterfortresses)
+* 
