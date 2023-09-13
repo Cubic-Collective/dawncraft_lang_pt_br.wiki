@@ -94,7 +94,7 @@
 * 🟧 [Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions) (enchdesc)
 * 🟩 [End Remastered](https://www.curseforge.com/minecraft/mc-mods/endremastered) (endrem)
 * 🟥 [Enlightend](https://www.curseforge.com/minecraft/mc-mods/enlightend) (enlightened_end)
-* 🟦 []() (entangled)
+* 🟩 []() (entangled)
 * 🟩 []() (entityculling)
 * 🟩 []() (epicfight)
 * 🟧 []() (farmersdelight)
