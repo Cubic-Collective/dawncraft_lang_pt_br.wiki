@@ -85,7 +85,7 @@
 * 🟩 [Dungeons Enhanced](https://www.curseforge.com/minecraft/mc-mods/dungeonsenhanced) (dungeons_enhanced)
 * 🟩 [Earth Mobs](https://www.curseforge.com/minecraft/mc-mods/earth-mobs) (earthmobsmod)
 * 🟩 [Easy Magic](https://www.curseforge.com/minecraft/mc-mods/easy-magic) (easymagic)
-* 🟩 [Ecologics](https://www.curseforge.com/minecraft/mc-mods/ecologics) (ecologics)
+* 🟩 [Ecologics] (https://www.curseforge.com/minecraft/mc-mods/ecologics) (ecologics)
 * 🟩 [Epicfight - Dual GreatSword](https://www.curseforge.com/minecraft/mc-mods/epicfight-dual-greatsword) (efdg)
 * 🟩 [Effective](https://www.curseforge.com/minecraft/mc-mods/effective-forge) (effective_fg)
 * 🟩 [Effortless Building](https://www.curseforge.com/minecraft/mc-mods/effortless-building) (effortlessbuilding)
