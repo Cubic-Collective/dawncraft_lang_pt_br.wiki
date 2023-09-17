@@ -205,7 +205,7 @@
 * 🟧 [Valhelsia Structures](https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures) (valhelsia_structures)
 * 🟩 [Drip Sounds](https://www.curseforge.com/minecraft/mc-mods/waterdripsound) (waterdripsound)
 * 🟧 [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones) (waystones)
-* 🟩 []() (weaponmaster)
+* 🟩 [YDM's Weapon Master](https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master) (weaponmaster)
 * 🟧 [The Wild Backport](https://www.curseforge.com/minecraft/mc-mods/the-wild-backport) (wildbackport)
 * 🟥 [YUNG's Extras](https://www.curseforge.com/minecraft/mc-mods/yungs-extras) (yungsextras)
 * 🟩 [Zen Summoning](https://www.curseforge.com/minecraft/mc-mods/zen-summoning) (zensummoning)
