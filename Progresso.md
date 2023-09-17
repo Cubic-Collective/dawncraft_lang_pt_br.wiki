@@ -180,7 +180,7 @@
 * 🟩 [Moonlight Lib](https://www.curseforge.com/minecraft/mc-mods/selene) (selene)
 * 🟩 [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) (sereneseasons)
 * 🟩 [Simple Backups](https://www.curseforge.com/minecraft/mc-mods/simple-backups) (simplebackups)
-* 🟩 []() (smoothboot)
+* 🟩 [Smooth Boot (Reloaded)](https://www.curseforge.com/minecraft/mc-mods/smooth-boot-reloaded) (smoothboot)
 * 🟩 [Snuffles](https://www.curseforge.com/minecraft/mc-mods/snuffles) (snuffles)
 * 🟩 [Spice of Life: Apple Pie Edition](https://www.curseforge.com/minecraft/mc-mods/spice-of-life-apple-pie-edition) (solapplepie)
 * 🟧 [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) (sophisticatedbackpacks)
