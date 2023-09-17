@@ -178,7 +178,7 @@
 * 🟧 [Savage & Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage) (savage_and_ravage)
 * 🟩 [Scattered Weapons](https://www.curseforge.com/minecraft/mc-mods/scattered-weapons) (scattered_weapons)
 * 🟩 [Second Chance](https://www.curseforge.com/minecraft/mc-mods/second-chance-forge) (secondchanceforge)
-* 🟩 []() (selene)
+* 🟩 [Moonlight Lib](https://www.curseforge.com/minecraft/mc-mods/selene) (selene)
 * 🟩 [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) (sereneseasons)
 * 🟩 [Simple Backups](https://www.curseforge.com/minecraft/mc-mods/simple-backups) (simplebackups)
 * 🟩 []() (smoothboot)
