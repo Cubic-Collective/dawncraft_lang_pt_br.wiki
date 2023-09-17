@@ -110,7 +110,7 @@
 * 🟦 [Hexerei](https://www.curseforge.com/minecraft/mc-mods/hexerei) (hexerei)
 * 🟥 [Hit Indication](https://www.curseforge.com/minecraft/mc-mods/hit-indication) (hitindication)
 * 🟧 [Human Companions](https://www.curseforge.com/minecraft/mc-mods/human-companions) (humancompanions)
-* 🟧 [Hunter'sReturn](https://www.curseforge.com/minecraft/mc-mods/huntersreturn) (hunterillager)
+* 🟧 [Hunter's Return](https://www.curseforge.com/minecraft/mc-mods/huntersreturn) (hunterillager)
 * 🟩 [Integrated Dungeons and Structures](https://www.curseforge.com/minecraft/mc-mods/idas) (idas)
 * 🟥 [Illage and Spillage](https://www.curseforge.com/minecraft/mc-mods/illage-and-spillage) (illageandspillage)
 * 🟥 [Immersive Weathering](https://www.curseforge.com/minecraft/mc-mods/immersive-weathering-forge) (immersive_weathering)
