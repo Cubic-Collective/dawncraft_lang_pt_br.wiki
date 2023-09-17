@@ -149,7 +149,6 @@
 * 🟩 [Nether's Delight](https://www.curseforge.com/minecraft/mc-mods/nethers-delight) (nethersdelight)
 * 🟩 [Nether Skeletons](https://www.curseforge.com/minecraft/mc-mods/nether-skeletons) (netherskeletons)
 * 🟩 [Not Enough Animations](https://www.curseforge.com/minecraft/mc-mods/not-enough-animations) (notenoughanimations)
-* 🟥 []() (nourished_end)
 * 🟦 [Phantasmic](https://www.curseforge.com/minecraft/mc-mods/phantasmic) (nourished_nether)
 * 🟩 [Nyf's Quivers](https://www.curseforge.com/minecraft/mc-mods/nyfs-quivers) (nyfsquiver)
 * 🟩 [Obscuria's Essentials](https://www.curseforge.com/minecraft/mc-mods/ob-core) (ob_core)
