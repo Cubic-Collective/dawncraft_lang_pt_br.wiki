@@ -10,7 +10,7 @@
 * 🟩 A Little... Help (a_little_help.snbt)
 * 🟩 Brewing (brewing.snbt)
 * 🟩 Enchanting (enchanting.snbt)
-* 🟥 Exploration (exploration.snbt)
+* 🟦 Exploration (exploration.snbt)
 * 🟩 Getting Started (dawncraft.snbt)
 * 🟩 Lost and Found (Quest Map Replacements) (lost__found_quest_map_replacements.snbt)
 * 🟩 Magic (magic.snbt)
