@@ -94,7 +94,7 @@
 * 🟩 [FTB Teams](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) (ftbteams)
 * 🟧 [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) (farmersdelight)
 * 🟩 [FastWorkbench](https://www.curseforge.com/minecraft/mc-mods/fastworkbench) (fastbench)
-* 🟨 [Fastload](https://www.curseforge.com/minecraft/mc-mods/fastload) (fastload)
+* 🟦 [Fastload](https://www.curseforge.com/minecraft/mc-mods/fastload) (fastload)
 * 🟩 [Follow Me](https://www.curseforge.com/minecraft/mc-mods/follow-me) (follow_me)
 * 🟩 [Game Stages](https://www.curseforge.com/minecraft/mc-mods/game-stages) (gamestages)
 * 🟩 [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib) (geckolib3)
