@@ -50,7 +50,7 @@
 * 🟩 [Champions](https://www.curseforge.com/minecraft/mc-mods/champions) (champions)
 * 🟩 [Citadel](https://www.curseforge.com/minecraft/mc-mods/citadel) (citadel)
 * 🟧 [Claim Chunk](https://www.curseforge.com/minecraft/mc-mods/claim-chunk) (cc)
-* 🟨 [Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config) (cloth-config2)
+* 🟦 [Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config) (cloth-config2)
 * 🟩 [Cloud Storage](https://www.curseforge.com/minecraft/mc-mods/alexs-cloud-storage) (cloudstorage)
 * 🟩 [Comforts](https://www.curseforge.com/minecraft/mc-mods/comforts) (comforts)
 * 🟩 [Compass Coords](https://www.curseforge.com/minecraft/mc-mods/compass-coords) (compasscoords)
