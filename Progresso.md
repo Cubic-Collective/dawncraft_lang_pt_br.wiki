@@ -88,7 +88,7 @@
 * 🟩 [Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod) (epicfight)
 * 🟩 [Epic Knights: Shields, Armor and Weapons](https://www.curseforge.com/minecraft/mc-mods/epic-knights-armor-and-weapons) (magistuarmory)
 * 🟩 [Epicfight - Dual GreatSword](https://www.curseforge.com/minecraft/mc-mods/epicfight-dual-greatsword) (efdg)
-* 🟨 [FPS Reducer](https://www.curseforge.com/minecraft/mc-mods/fps-reducer) (fpsreducer)
+* 🟦 [FPS Reducer](https://www.curseforge.com/minecraft/mc-mods/fps-reducer) (fpsreducer)
 * 🟩 [FTB Library](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge) (ftblibrary)
 * 🟨 [FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) (ftbquests)
 * 🟩 [FTB Teams](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) (ftbteams)
