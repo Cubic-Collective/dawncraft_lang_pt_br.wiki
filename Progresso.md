@@ -127,7 +127,7 @@
 * 🟩 [Lil' Wings](https://www.curseforge.com/minecraft/mc-mods/lil-wings) (lilwings)
 * 🟩 [Lootr](https://www.curseforge.com/minecraft/mc-mods/lootr) (lootr)
 * 🟩 [Majrusz Library](https://www.curseforge.com/minecraft/mc-mods/majrusz-library) (mlib)
-* 🟥 [Majrusz's Progressive Difficulty](https://www.curseforge.com/minecraft/mc-mods/majruszs-progressive-difficulty) (majruszsdifficulty)
+* 🟦 [Majrusz's Progressive Difficulty](https://www.curseforge.com/minecraft/mc-mods/majruszs-progressive-difficulty) (majruszsdifficulty)
 * 🟩 [Meet Your Fight](https://www.curseforge.com/minecraft/mc-mods/meet-your-fight) (meetyourfight)
 * 🟩 [Mimic](https://www.curseforge.com/minecraft/mc-mods/mimic-mod) (mimic)
 * 🟩 [MmmMmmMmmMmm](https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm) (dummmmmmy)
