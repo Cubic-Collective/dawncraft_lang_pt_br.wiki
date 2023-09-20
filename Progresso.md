@@ -148,7 +148,7 @@
 * 🟥 [Paladin's Furniture](https://www.curseforge.com/minecraft/mc-mods/paladins-furniture) (pfm)
 * 🟩 [Paragliders](https://www.curseforge.com/minecraft/mc-mods/paragliders) (paraglider)
 * 🟩 [Passable Foliage](https://www.curseforge.com/minecraft/mc-mods/passable-foliage) (passablefoliage)
-* 🟨 [Patchouli](https://www.curseforge.com/minecraft/mc-mods/patchouli) (patchouli)
+* 🟦 [Patchouli](https://www.curseforge.com/minecraft/mc-mods/patchouli) (patchouli)
 * 🟩 [Phantasmic](https://www.curseforge.com/minecraft/mc-mods/phantasmic) (nourished_nether)
 * 🟩 [Piglin Proliferation](https://www.curseforge.com/minecraft/mc-mods/piglin-proliferation) (piglinproliferation)
 * 🟩 [Pineapple Delight](https://www.curseforge.com/minecraft/mc-mods/pineapple-delight) (pineapple_delight)
