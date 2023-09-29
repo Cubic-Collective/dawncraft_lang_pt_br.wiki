@@ -197,7 +197,7 @@
 * 🟩 [Unvoted & Shelved](https://www.curseforge.com/minecraft/mc-mods/unvoted-shelved) (unvotedandshelved)
 * 🟩 [Valhelsia Core](https://www.curseforge.com/minecraft/mc-mods/valhelsia-core) (valhelsia_core)
 * 🟧 [Valhelsia Structures](https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures) (valhelsia_structures)
-* 🟦 [Vanilla Expanded - Orcz](https://www.curseforge.com/minecraft/mc-mods/orcz) (orcz)
+* 🟩 [Vanilla Expanded - Orcz](https://www.curseforge.com/minecraft/mc-mods/orcz) (orcz)
 * 🟧 [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones) (waystones)
 * 🟩 [When Dungeons Arise](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise) (dungeons_arise)
 * 🟩 [YDM's MobHealthBar](https://www.curseforge.com/minecraft/mc-mods/ydms-mobhealthbar-mod) (mobhealthbar)
