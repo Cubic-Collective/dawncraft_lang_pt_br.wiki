@@ -166,7 +166,7 @@
 * 🟩 [Recipe Stages](https://www.curseforge.com/minecraft/mc-mods/recipe-stages) (recipestages)
 * 🟨 [REI Plugin Compatibilities (REIPC)](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items-hacks) (jei)
 * 🟩 [Reputation](https://www.curseforge.com/minecraft/mc-mods/reputation) (reputation)
-* 🟥 [Restored Earth](https://www.curseforge.com/minecraft/mc-mods/restored-earth) (restored_earth)
+* 🟦 [Restored Earth](https://www.curseforge.com/minecraft/mc-mods/restored-earth) (restored_earth)
 * 🟩 [Revamped Phantoms](https://www.curseforge.com/minecraft/mc-mods/revamped-phantoms) (revamped_phantoms)
 * 🟨 [Roughly Enough Items](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) (roughlyenoughitems)
 * 🟨 [Savage & Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage) (savage_and_ravage)
