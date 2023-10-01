@@ -99,7 +99,7 @@
 * 🟩 [Game Stages](https://www.curseforge.com/minecraft/mc-mods/game-stages) (gamestages)
 * 🟩 [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib) (geckolib3)
 * 🟧 [Goblin Traders](https://www.curseforge.com/minecraft/mc-mods/goblin-traders) (goblintraders)
-* 🟥 [Goblins & Dungeons](https://www.curseforge.com/minecraft/mc-mods/goblins-dungeons) (goblinsanddungeons)
+* 🟦 [Goblins & Dungeons](https://www.curseforge.com/minecraft/mc-mods/goblins-dungeons) (goblinsanddungeons)
 * 🟧 [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) (guardvillagers)
 * 🟩 [HT's TreeChop](https://www.curseforge.com/minecraft/mc-mods/treechop) (treechop)
 * 🟩 [Habitat](https://www.curseforge.com/minecraft/mc-mods/habitat) (habitat)
