@@ -107,7 +107,7 @@
 * 🟥 [Hit Indication](https://www.curseforge.com/minecraft/mc-mods/hit-indication) (hitindication)
 * 🟩 [Human Companions](https://www.curseforge.com/minecraft/mc-mods/human-companions) (humancompanions)
 * 🟩 [Hunter's Return](https://www.curseforge.com/minecraft/mc-mods/huntersreturn) (hunterillager)
-* 🟥 [Illage and Spillage](https://www.curseforge.com/minecraft/mc-mods/illage-and-spillage) (illageandspillage)
+* 🟦 [Illage and Spillage](https://www.curseforge.com/minecraft/mc-mods/illage-and-spillage) (illageandspillage)
 * 🟥 [Immersive Weathering](https://www.curseforge.com/minecraft/mc-mods/immersive-weathering-forge) (immersive_weathering)
 * 🟩 [Improved Mobs](https://www.curseforge.com/minecraft/mc-mods/improved-mobs) (improvedmobs)
 * 🟩 [Incendium](https://www.curseforge.com/minecraft/mc-mods/incendium) (incendium)
