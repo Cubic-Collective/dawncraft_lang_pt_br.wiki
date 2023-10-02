@@ -103,7 +103,7 @@
 * 🟧 [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) (guardvillagers)
 * 🟩 [HT's TreeChop](https://www.curseforge.com/minecraft/mc-mods/treechop) (treechop)
 * 🟩 [Habitat](https://www.curseforge.com/minecraft/mc-mods/habitat) (habitat)
-* 🟦 [Hexerei](https://www.curseforge.com/minecraft/mc-mods/hexerei) (hexerei)
+* 🟩 [Hexerei](https://www.curseforge.com/minecraft/mc-mods/hexerei) (hexerei)
 * 🟥 [Hit Indication](https://www.curseforge.com/minecraft/mc-mods/hit-indication) (hitindication)
 * 🟩 [Human Companions](https://www.curseforge.com/minecraft/mc-mods/human-companions) (humancompanions)
 * 🟩 [Hunter's Return](https://www.curseforge.com/minecraft/mc-mods/huntersreturn) (hunterillager)
