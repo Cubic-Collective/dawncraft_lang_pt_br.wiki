@@ -187,6 +187,7 @@
 * 🟩 [TenshiLib](https://www.curseforge.com/minecraft/mc-mods/tenshilib) (tenshilib)
 * 🟩 [TerraBlender](https://www.curseforge.com/minecraft/mc-mods/terrablender) (terrablender)
 * 🟩 [Terralith](https://www.curseforge.com/minecraft/mc-mods/terralith) (terralith)
+* 🟥 [TexTrue's Embeddium Options](https://www.curseforge.com/minecraft/mc-mods/textrues-embeddium-options) (reeses-sodium-options)
 * 🟩 [The Conjurer](https://www.curseforge.com/minecraft/mc-mods/the-conjurer) (conjurer_illager)
 * 🟥 [The Undead Revamped](https://www.curseforge.com/minecraft/mc-mods/theundead) (undead_revamp2)
 * 🟧 [The Wild Backport](https://www.curseforge.com/minecraft/mc-mods/the-wild-backport) (wildbackport)
