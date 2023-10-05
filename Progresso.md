@@ -211,4 +211,4 @@
 * 🟩 [YUNG's Better Witch Huts](https://www.curseforge.com/minecraft/mc-mods/yungs-better-witch-huts) (betterwitchhuts)
 * 🟥 [YUNG's Extras](https://www.curseforge.com/minecraft/mc-mods/yungs-extras) (yungsextras)
 * 🟩 [Zen Summoning](https://www.curseforge.com/minecraft/mc-mods/zen-summoning) (zensummoning)
-* 🟥 [Zombie Variants](https://www.curseforge.com/minecraft/mc-mods/zombie-variants-forge) (zombie_variants)
+* 🟩 [Zombie Variants](https://www.curseforge.com/minecraft/mc-mods/zombie-variants-forge) (zombie_variants)
