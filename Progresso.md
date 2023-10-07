@@ -19,7 +19,7 @@
 * 🟩 Storage (storage.snbt)
 * 🟩 Test (test.snbt)
 * 🟩 Useful Info (useful_commands_for_servers.snbt)
-* 🟦 Witchcraft (witchcraft.snbt)
+* 🟩 Witchcraft (witchcraft.snbt)
 ### Missões
 * 🟩 118/118 - 100%
 ### Mods
