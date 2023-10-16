@@ -176,7 +176,7 @@
 * 🟩 [Simple Backups](https://www.curseforge.com/minecraft/mc-mods/simple-backups) (simplebackups)
 * 🟩 [Smooth Boot (Reloaded)](https://www.curseforge.com/minecraft/mc-mods/smooth-boot-reloaded) (smoothboot)
 * 🟩 [Snuffles](https://www.curseforge.com/minecraft/mc-mods/snuffles) (snuffles)
-* 🟦 [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) (sophisticatedbackpacks)
+* 🟩 [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) (sophisticatedbackpacks)
 * 🟨 [Sophisticated Core](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) (sophisticatedcore)
 * 🟩 [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered) (sound_physics_remastered)
 * 🟩 [Spice of Life: Apple Pie Edition](https://www.curseforge.com/minecraft/mc-mods/spice-of-life-apple-pie-edition) (solapplepie)
