@@ -40,7 +40,7 @@
 * 🟩 [BisectHosting Server Integration Menu](https://www.curseforge.com/minecraft/mc-mods/bisecthosting-server-integration-menu-forge) (bhmenu)
 * 🟩 [Blood And Madness](https://www.curseforge.com/minecraft/mc-mods/blood-and-madness) (bloodandmadness)
 * 🟨 [Blue Skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies) (blue_skies)
-* 🟨 [Blueprint](https://www.curseforge.com/minecraft/mc-mods/blueprint) (blueprint)
+* 🟩 [Blueprint](https://www.curseforge.com/minecraft/mc-mods/blueprint) (blueprint)
 * 🟧 [Bookshelf](https://www.curseforge.com/minecraft/mc-mods/bookshelf) (bookshelf)
 * 🟩 [BraincellAPI](https://www.curseforge.com/minecraft/mc-mods/braincellapi) (braincell)
 * 🟩 [BrassAmber BattleTowers](https://www.curseforge.com/minecraft/mc-mods/brassamberbattletowers) (ba_bt)
