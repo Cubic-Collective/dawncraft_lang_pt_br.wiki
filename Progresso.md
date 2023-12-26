@@ -136,7 +136,7 @@
 * 🟩 [Monster Plus](https://www.curseforge.com/minecraft/mc-mods/monster-plus) (monsterplus)
 * 🟩 [Moonlight Lib](https://www.curseforge.com/minecraft/mc-mods/selene) (selene)
 * 🟩 [More Villagers](https://www.curseforge.com/minecraft/mc-mods/more-villagers) (morevillagers)
-* 🟦 [Mowzie's Mobs](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs) (mowziesmobs)
+* 🟩 [Mowzie's Mobs](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs) (mowziesmobs)
 * 🟩 [Mutant Monsters](https://www.curseforge.com/minecraft/mc-mods/mutant-monsters) (mutantmonsters)
 * 🟩 [Nether Skeletons](https://www.curseforge.com/minecraft/mc-mods/nether-skeletons) (netherskeletons)
 * 🟩 [Nether's Delight](https://www.curseforge.com/minecraft/mc-mods/nethers-delight) (nethersdelight)
