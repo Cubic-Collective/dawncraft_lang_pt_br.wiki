@@ -24,7 +24,7 @@
 * 🟩 118/118 - 100%
 ### Mods
 * 🟩 [Alex's Delight](https://www.curseforge.com/minecraft/mc-mods/alexs-delight) (alexsdelight)
-* 🟦 [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) (alexsmobs)
+* 🟩 [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) (alexsmobs)
 * 🟩 [Antique Atlas](https://www.curseforge.com/minecraft/mc-mods/antique-atlas) (antiqueatlas)
 * 🟩 [Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis) (apotheosis)
 * 🟩 [Aquamirae](https://www.curseforge.com/minecraft/mc-mods/ob-aquamirae) (aquamirae)
