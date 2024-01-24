@@ -79,7 +79,7 @@
 * 🟩 [Effective](https://www.curseforge.com/minecraft/mc-mods/effective-forge) (effective_fg)
 * 🟩 [Effortless Building](https://www.curseforge.com/minecraft/mc-mods/effortless-building) (effortlessbuilding)
 * 🟨 [Enchant With Mob](https://www.curseforge.com/minecraft/mc-mods/enchant-with-mob) (enchantwithmob)
-* 🟦 [Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions) (enchdesc)
+* 🟩 [Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions) (enchdesc)
 * 🟩 [Enchantment Limiter](https://www.curseforge.com/minecraft/mc-mods/enchantment-limiter) (enchantlimiter)
 * 🟩 [End Remastered](https://www.curseforge.com/minecraft/mc-mods/endremastered) (endrem)
 * 🟥 [Enlightend](https://www.curseforge.com/minecraft/mc-mods/enlightend) (enlightened_end)
