@@ -182,7 +182,7 @@
 * 🟩 [Spice of Life: Apple Pie Edition](https://www.curseforge.com/minecraft/mc-mods/spice-of-life-apple-pie-edition) (solapplepie)
 * 🟧 [Storage Drawers](https://www.curseforge.com/minecraft/mc-mods/storage-drawers) (storagedrawers)
 * 🟧 [Straw Golem Rebaled](https://www.curseforge.com/minecraft/mc-mods/strawgolem-reborn) (strawgolem)
-* 🟨 [Structure Gel API](https://www.curseforge.com/minecraft/mc-mods/structure-gel-api) (structure_gel)
+* 🟩 [Structure Gel API](https://www.curseforge.com/minecraft/mc-mods/structure-gel-api) (structure_gel)
 * 🟨 [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) (supplementaries)
 * 🟩 [TenshiLib](https://www.curseforge.com/minecraft/mc-mods/tenshilib) (tenshilib)
 * 🟩 [TerraBlender](https://www.curseforge.com/minecraft/mc-mods/terrablender) (terrablender)
