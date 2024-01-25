@@ -36,7 +36,7 @@
 * 🟩 [Better Biome Blend](https://www.curseforge.com/minecraft/mc-mods/better-biome-blend) (betterbiomeblend)
 * 🟩 [Better Compatibility Checker](https://www.curseforge.com/minecraft/mc-mods/better-compatibility-checker) (bcc)
 * 🟩 [Better Statistics Screen](https://www.curseforge.com/minecraft/mc-mods/better-stats) (betterstats)
-* 🟦 [Biome Makeover](https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge) (biomemakeover)
+* 🟩 [Biome Makeover](https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge) (biomemakeover)
 * 🟩 [BisectHosting Server Integration Menu](https://www.curseforge.com/minecraft/mc-mods/bisecthosting-server-integration-menu-forge) (bhmenu)
 * 🟩 [Blood And Madness](https://www.curseforge.com/minecraft/mc-mods/blood-and-madness) (bloodandmadness)
 * 🟨 [Blue Skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies) (blue_skies)
