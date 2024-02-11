@@ -1,5 +1,5 @@
 # Progresso da Tradução
-### Legenda
+### Legendas
 * 🟩 Traduzido
 * 🟦 Em Revisão
 * 🟨 Incompleto
