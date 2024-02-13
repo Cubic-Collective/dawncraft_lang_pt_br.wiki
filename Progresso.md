@@ -160,7 +160,7 @@
 * 🟩 [Progressive Bosses](https://www.curseforge.com/minecraft/mc-mods/progressive-bosses) (progressivebosses)
 * 🟩 [Project MMO](https://www.curseforge.com/minecraft/mc-mods/project-mmo) (minecraft/pmmo)
 * 🟨 [Project MMO](https://www.curseforge.com/minecraft/mc-mods/project-mmo) (pmmo)
-* 🟨 [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) (quark)
+* 🟦 [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) (quark)
 * 🟩 [Quest Giver](https://www.curseforge.com/minecraft/mc-mods/quest-giver) (quest_giver)
 * 🟩 [ReAuth](https://www.curseforge.com/minecraft/mc-mods/reauth) (reauth)
 * 🟩 [Recipe Stages](https://www.curseforge.com/minecraft/mc-mods/recipe-stages) (recipestages)
