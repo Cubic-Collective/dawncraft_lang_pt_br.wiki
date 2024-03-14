@@ -15,7 +15,7 @@
 * 🟩 Lost and Found (Quest Map Replacements) (lost__found_quest_map_replacements.snbt)
 * 🟩 Magic (magic.snbt)
 * 🟨 Notorious Creatures in this Realm... (bossesminibosses_in_this_realm.snbt)
-* 🟩 Reforging and Socketing (reforging_and_socketing.snbt)
+* 🟨 Reforging and Socketing (reforging_and_socketing.snbt)
 * 🟥 Rewards (monster_coins.snbt)
 * 🟩 Storage (storage.snbt)
 * 🟩 Test (test.snbt)
