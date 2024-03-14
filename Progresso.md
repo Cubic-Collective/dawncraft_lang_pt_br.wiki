@@ -22,7 +22,8 @@
 * 🟩 Useful Info (useful_commands_for_servers.snbt)
 * 🟩 Witchcraft (witchcraft.snbt)
 ### Missões
-* 🟩 118/118 - 100%
+* 🟨 117/118 - 100%
+* quest_0072_01b
 ### Mods
 * 🟩 [Alex's Delight](https://www.curseforge.com/minecraft/mc-mods/alexs-delight) (alexsdelight)
 * 🟩 [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) (alexsmobs)
