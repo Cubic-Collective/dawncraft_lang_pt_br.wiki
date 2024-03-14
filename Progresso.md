@@ -16,6 +16,7 @@
 * 🟩 Magic (magic.snbt)
 * 🟥 Notorious Creatures in this Realm... (bossesminibosses_in_this_realm.snbt)
 * 🟩 Reforging and Socketing (reforging_and_socketing.snbt)
+* 🟩 Rewards (monster_coins.snbt)
 * 🟩 Storage (storage.snbt)
 * 🟩 Test (test.snbt)
 * 🟩 Useful Info (useful_commands_for_servers.snbt)
