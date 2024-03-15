@@ -87,7 +87,7 @@
 * 🟥 [Enlightend](https://www.curseforge.com/minecraft/mc-mods/enlightend) (enlightened_end)
 * 🟩 [Entangled](https://www.curseforge.com/minecraft/mc-mods/entangled) (entangled)
 * 🟩 [Entity Culling](https://www.curseforge.com/minecraft/mc-mods/entityculling) (entityculling)
-* 🟩 [Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod) (epicfight)
+* 🟨 [Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod) (epicfight)
 * 🟩 [Epic Knights: Shields, Armor and Weapons](https://www.curseforge.com/minecraft/mc-mods/epic-knights-armor-and-weapons) (magistuarmory)
 * 🟩 [Epicfight - Dual GreatSword](https://www.curseforge.com/minecraft/mc-mods/epicfight-dual-greatsword) (efdg)
 * 🟩 [FPS Reducer](https://www.curseforge.com/minecraft/mc-mods/fps-reducer) (fpsreducer)
