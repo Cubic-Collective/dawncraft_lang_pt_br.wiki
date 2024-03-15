@@ -24,6 +24,7 @@
 ### Missões
 * 🟨 117/158 - 100%
     * quest_0072_01b
+    * quests 125 a 164
 ### Mods
 * 🟩 [Alex's Delight](https://www.curseforge.com/minecraft/mc-mods/alexs-delight) (alexsdelight)
 * 🟩 [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) (alexsmobs)
