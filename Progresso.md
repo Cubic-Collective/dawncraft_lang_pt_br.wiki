@@ -134,7 +134,7 @@
 * 🟩 [Meet Your Fight](https://www.curseforge.com/minecraft/mc-mods/meet-your-fight) (meetyourfight)
 * 🟩 [Mimic](https://www.curseforge.com/minecraft/mc-mods/mimic-mod) (mimic)
 * 🟩 [MmmMmmMmmMmm](https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm) (dummmmmmy)
-* 🟩 [ModernFix](https://www.curseforge.com/minecraft/mc-mods/modernfix) (modernfix)
+* 🟨 [ModernFix](https://www.curseforge.com/minecraft/mc-mods/modernfix) (modernfix)
 * 🟩 [Monster Plus](https://www.curseforge.com/minecraft/mc-mods/monster-plus) (monsterplus)
 * 🟩 [Moonlight Lib](https://www.curseforge.com/minecraft/mc-mods/selene) (selene)
 * 🟩 [More Villagers](https://www.curseforge.com/minecraft/mc-mods/more-villagers) (morevillagers)
