@@ -60,7 +60,7 @@
 * 🟩 [Corpse](https://www.curseforge.com/minecraft/mc-mods/corpse) (corpse)
 * 🟧 [CraftPresence](https://www.curseforge.com/minecraft/mc-mods/craftpresence) (craftpresence)
 * 🟩 [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) (crafttweaker)
-* 🟨 [Create](https://www.curseforge.com/minecraft/mc-mods/create) (create)
+* 🟧 [Create](https://www.curseforge.com/minecraft/mc-mods/create) (create)
 * 🟩 [CreativeCore](https://www.curseforge.com/minecraft/mc-mods/creativecore) (creativecore)
 * 🟩 [Creeper Overhaul](https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul) (creeperoverhaul)
 * 🟩 [CullLessLeaves Reforged](https://www.curseforge.com/minecraft/mc-mods/culllessleaves-reforged) (cull-less-leaves)
