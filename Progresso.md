@@ -175,7 +175,7 @@
 * 🟩 [Scattered Weapons](https://www.curseforge.com/minecraft/mc-mods/scattered-weapons) (scattered_weapons)
 * 🟩 [Second Chance](https://www.curseforge.com/minecraft/mc-mods/second-chance-forge) (secondchanceforge)
 * 🟩 [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) (sereneseasons)
-* 🟩 [Simple Backups](https://www.curseforge.com/minecraft/mc-mods/simple-backups) (simplebackups)
+* 🟨 [Simple Backups](https://www.curseforge.com/minecraft/mc-mods/simple-backups) (simplebackups)
 * 🟩 [Smooth Boot (Reloaded)](https://www.curseforge.com/minecraft/mc-mods/smooth-boot-reloaded) (smoothboot)
 * 🟩 [Snuffles](https://www.curseforge.com/minecraft/mc-mods/snuffles) (snuffles)
 * 🟩 [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) (sophisticatedbackpacks)
