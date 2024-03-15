@@ -73,7 +73,7 @@
 * 🟩 [Difficult Raids](https://www.curseforge.com/minecraft/mc-mods/difficult-raids) (difficultraids)
 * 🟩 [Dragon Mounts: Legacy](https://www.curseforge.com/minecraft/mc-mods/dragon-mounts-legacy) (dragonmounts)
 * 🟩 [Drip Sounds](https://www.curseforge.com/minecraft/mc-mods/waterdripsound) (waterdripsound)
-* 🟩 [Drippy Loading Screen](https://www.curseforge.com/minecraft/mc-mods/drippy-loading-screen) (drippyloadingscreen)
+* 🟨 [Drippy Loading Screen](https://www.curseforge.com/minecraft/mc-mods/drippy-loading-screen) (drippyloadingscreen)
 * 🟩 [Dungeons Enhanced](https://www.curseforge.com/minecraft/mc-mods/dungeonsenhanced) (dungeons_enhanced)
 * 🟩 [Earth Mobs](https://www.curseforge.com/minecraft/mc-mods/earth-mobs) (earthmobsmod)
 * 🟩 [Easy Magic](https://www.curseforge.com/minecraft/mc-mods/easy-magic) (easymagic)
