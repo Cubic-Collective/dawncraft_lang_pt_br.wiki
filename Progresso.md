@@ -50,7 +50,7 @@
 * 🟩 [BrassAmber BattleTowers](https://www.curseforge.com/minecraft/mc-mods/brassamberbattletowers) (ba_bt)
 * 🟩 [Brutal Bosses](https://www.curseforge.com/minecraft/mc-mods/brutal-bosses-dungeon) (brutalbosses)
 * 🟩 [Bygone Nether](https://www.curseforge.com/minecraft/mc-mods/bygone-nether) (bygonenether)
-* 🟦 [Caelus API](https://www.curseforge.com/minecraft/mc-mods/caelus) (caelus)
+* 🟩 [Caelus API](https://www.curseforge.com/minecraft/mc-mods/caelus) (caelus)
 * 🟩 [Callable Horses](https://www.curseforge.com/minecraft/mc-mods/callable-horses) (callablehorses)
 * 🟩 [Champions](https://www.curseforge.com/minecraft/mc-mods/champions) (champions)
 * 🟩 [Citadel](https://www.curseforge.com/minecraft/mc-mods/citadel) (citadel)
