@@ -73,7 +73,7 @@
 * 🟩 [Darker Souls](https://www.curseforge.com/minecraft/mc-mods/darker-souls) (darkersouls)
 * 🟨 [DawnCraft Mobs](https://www.curseforge.com/minecraft/mc-mods/dawncraft-mobs) (dawncraft_mobs)
 * 🟨 [DawnCraft Tweaks](https://www.curseforge.com/minecraft/mc-mods/dawncraft-tweaks) (dawncraft_tweaks)
-* 🟦 [DC Classes](https://www.curseforge.com/minecraft/mc-mods/dc-classes) (dcclasses)
+* 🟩 [DC Classes](https://www.curseforge.com/minecraft/mc-mods/dc-classes) (dcclasses)
 * 🟩 [Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options) (defaultoptions)
 * 🟩 [Difficult Raids](https://www.curseforge.com/minecraft/mc-mods/difficult-raids) (difficultraids)
 * 🟥 [DoesPotatoTick?](https://www.curseforge.com/minecraft/mc-mods/doespotatotick) (doespotatotick)
