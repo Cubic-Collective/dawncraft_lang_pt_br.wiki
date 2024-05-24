@@ -26,6 +26,7 @@
     * quest_0072_01b
     * quests 125 a 164
 ### Mods
+* 🟧 [Aggro Fix](https://www.curseforge.com/minecraft/mc-mods/aggro-fix) (aggrofix)
 * 🟩 [Alex's Delight](https://www.curseforge.com/minecraft/mc-mods/alexs-delight) (alexsdelight)
 * 🟩 [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) (alexsmobs)
 * 🟩 [Antique Atlas](https://www.curseforge.com/minecraft/mc-mods/antique-atlas) (antiqueatlas)
@@ -86,6 +87,7 @@
 * 🟩 [Ecologics](https://www.curseforge.com/minecraft/mc-mods/ecologics) (ecologics)
 * 🟩 [Effective](https://www.curseforge.com/minecraft/mc-mods/effective-forge) (effective_fg)
 * 🟩 [Effortless Building](https://www.curseforge.com/minecraft/mc-mods/effortless-building) (effortlessbuilding)
+* 🟧 [Embeddium](https://www.curseforge.com/minecraft/mc-mods/embeddium) (embeddium)
 * 🟨 [Enchant With Mob](https://www.curseforge.com/minecraft/mc-mods/enchant-with-mob) (enchantwithmob)
 * 🟩 [Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions) (enchdesc)
 * 🟩 [Enchantment Limiter](https://www.curseforge.com/minecraft/mc-mods/enchantment-limiter) (enchantlimiter)
@@ -100,6 +102,7 @@
 * 🟩 [Epic Knights: Shields, Armor and Weapons](https://www.curseforge.com/minecraft/mc-mods/epic-knights-armor-and-weapons) (magistuarmory)
 * 🟩 [Epic Sanji](https://www.curseforge.com/minecraft/mc-mods/epic-sanji) (efmpirates)
 * 🟩 [Epicfight - Dual GreatSword](https://www.curseforge.com/minecraft/mc-mods/epicfight-dual-greatsword) (efdg)
+* 🟧 [Equipment Compare](https://www.curseforge.com/minecraft/mc-mods/equipment-compare) (equipmentcompare)
 * 🟥 [FancyMenu](https://www.curseforge.com/minecraft/mc-mods/fancymenu) (fancymenu)
 * 🟥 [Fantasy's Furniture](https://www.curseforge.com/minecraft/mc-mods/fantasys-furniture) (fantasyfurniture)
 * 🟩 [FPS Reducer](https://www.curseforge.com/minecraft/mc-mods/fps-reducer) (fpsreducer)
