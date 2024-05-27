@@ -22,7 +22,7 @@
 * 🟩 Useful Info (useful_commands_for_servers.snbt)
 * 🟩 Witchcraft (witchcraft.snbt)
 ### Missões
-* 🟨 158/158 - 100%
+* 🟩 158/158 - 100%
 ### Mods
 * 🟧 [Aggro Fix](https://www.curseforge.com/minecraft/mc-mods/aggro-fix) (aggrofix)
 * 🟩 [Alex's Delight](https://www.curseforge.com/minecraft/mc-mods/alexs-delight) (alexsdelight)
