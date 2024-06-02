@@ -8,7 +8,6 @@
 
 ### FTBQuests
 * 🟩 A Little... Help (a_little_help.snbt)
-* 🟩 Brewing (brewing.snbt)
 * 🟩 Enchanting (enchanting.snbt)
 * 🟩 Exploration (exploration.snbt)
 * 🟩 Getting Started (dawncraft.snbt)
