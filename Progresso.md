@@ -137,7 +137,7 @@
 * 🟩 [Jade](https://www.curseforge.com/minecraft/mc-mods/jade) (jade)
 * 🟥 [Jet and Elia's Armors](https://www.curseforge.com/minecraft/mc-mods/jet-and-elias-armors) (jet_and_elias_armors)
 * 🟨 [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) (journeymap)
-* 🟨 [Kobolds!](https://www.curseforge.com/minecraft/mc-mods/kobolds) (kobolds)
+* 🟩 [Kobolds!](https://www.curseforge.com/minecraft/mc-mods/kobolds) (kobolds)
 * 🟩 [L_Ender 's Cataclysm](https://www.curseforge.com/minecraft/mc-mods/l_ender-s-cataclysm) (cataclysm)
 * 🟧 [LambDynamicLights](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights) (lambdynlights)
 * 🟩 [Let Sleeping Dogs Lie](https://www.curseforge.com/minecraft/mc-mods/let-sleeping-dogs-lie) (dogslie)
