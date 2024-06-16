@@ -130,7 +130,7 @@
 * 🟩 [Integrated Dungeons and Structures](https://www.curseforge.com/minecraft/mc-mods/idas) (idas)
 * 🟩 [Integrated Stronghold](https://www.curseforge.com/minecraft/mc-mods/integrated-stronghold) (integrated_stronghold)
 * 🟥 [Inventory HUD+](https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge) (inventoryhud)
-* 🟥 [Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) (irons_spellbooks)
+* 🟩 [Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) (irons_spellbooks)
 * 🟨 [Item Filters](https://www.curseforge.com/minecraft/mc-mods/item-filters) (itemfilters)
 * 🟩 [ItemPhysic Full](https://www.curseforge.com/minecraft/mc-mods/itemphysic) (itemphysic)
 * 🟩 [JEITweaker](https://www.curseforge.com/minecraft/mc-mods/jeitweaker) (jeitweaker)
