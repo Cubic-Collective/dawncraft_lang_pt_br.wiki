@@ -94,7 +94,7 @@
 * 🟩 [Entangled](https://www.curseforge.com/minecraft/mc-mods/entangled) (entangled)
 * 🟩 [Entity Culling](https://www.curseforge.com/minecraft/mc-mods/entityculling) (entityculling)
 * 🟩 [Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod) (epicfight)
-* 🟦 [Epic Fight Knuckles Extended](https://www.curseforge.com/minecraft/mc-mods/epic-fight-knuckles-extended) (ef_weapon_extended)
+* 🟩 [Epic Fight Knuckles Extended](https://www.curseforge.com/minecraft/mc-mods/epic-fight-knuckles-extended) (ef_weapon_extended)
 * 🟦 [Epic Fight - Guandao Moveset](https://www.curseforge.com/minecraft/mc-mods/epic-fight-guandao-moveset) (falchionmoveset)
 * 🟩 [Epic Knights: Shields, Armor and Weapons](https://www.curseforge.com/minecraft/mc-mods/epic-knights-armor-and-weapons) (magistuarmory)
 * 🟩 [Epic Sanji](https://www.curseforge.com/minecraft/mc-mods/epic-sanji) (efmpirates)
