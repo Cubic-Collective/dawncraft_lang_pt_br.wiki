@@ -43,7 +43,7 @@
 * 🟨 [Blue Skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies) (blue_skies)
 * 🟩 [Blueprint](https://www.curseforge.com/minecraft/mc-mods/blueprint) (blueprint)
 * 🟧 [Bookshelf](https://www.curseforge.com/minecraft/mc-mods/bookshelf) (bookshelf)
-* 🟥 [Bosses of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge) (bosses_of_mass_destruction)
+* 🟩 [Bosses of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge) (bosses_of_mass_destruction)
 * 🟩 [BraincellAPI](https://www.curseforge.com/minecraft/mc-mods/braincellapi) (braincell)
 * 🟩 [BrassAmber BattleTowers](https://www.curseforge.com/minecraft/mc-mods/brassamberbattletowers) (ba_bt)
 * 🟩 [Brutal Bosses](https://www.curseforge.com/minecraft/mc-mods/brutal-bosses-dungeon) (brutalbosses)
